@@ -1,5 +1,6 @@
 # Models/Entities for Connected Alarm App
 ### User
+* id
 * userName
 * firstName
 * lastName
@@ -9,16 +10,23 @@
 * profileMessage
 
 ### Participant
+* id
 * user
 * score
 * status
 
 ### Alarm
+* id
 * adminUser
 * participants - list of participant
-* alarmTime 
 * status
 * fromDate
 * toDate
 * score
 * groupAlarm - a boolean - groupAlarm?
+
+### AlarmTime
+* id
+* alarmTime 
+* date
+
