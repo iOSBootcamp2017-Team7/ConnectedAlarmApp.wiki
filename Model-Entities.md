@@ -8,17 +8,17 @@
 * profileImage
 * profileMessage
 
-### participants
+### Participant
 * user
 * score
 * status
 
 ### Alarm
 * adminUser
-* participants
+* participants - list of participant
 * alarmTime 
 * status
 * fromDate
 * toDate
 * score
-* groupAlarm?
+* groupAlarm - a boolean - groupAlarm?
