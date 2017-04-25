@@ -1,1 +1,1 @@
-Footer for Models
+© Connected Alarm App. All rights reserved.
