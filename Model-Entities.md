@@ -27,6 +27,12 @@
 
 ### AlarmTime
 * id
-* alarmTime 
+* alarmTime [datetime]
 * date
 
+### Alarm Contest
+* id
+* alarmTime [Entity]
+* alarm
+* status
+* creationTime
